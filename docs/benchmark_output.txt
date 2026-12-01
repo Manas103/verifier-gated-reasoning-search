@@ -1,0 +1,9 @@
+Verifier-gated search loop: full experiment run
+n_problems=20  token_budget_per_problem=1760  total_wall_seconds=2493.4
+
+solved rate, refinement ON:  0.0% (0/20)
+solved rate, refinement OFF: 20.0% (4/20)
+refinement's contribution:  -20.0 points
+
+accepted under unanimous-8 gate: 31 attempts, false-accept rate 87.1%
+accepted under majority-5 gate:  78 attempts, false-accept rate 94.87%

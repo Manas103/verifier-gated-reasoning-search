@@ -1,0 +1,13 @@
+{
+  "n_problems": 20,
+  "token_budget_per_problem": 1760,
+  "solved_rate_refine_on_pct": 0.0,
+  "solved_rate_refine_off_pct": 20.0,
+  "solved_rate_gain_points": -20.0,
+  "n_logged_attempts": 188,
+  "n_accepted_k8_unanimous": 31,
+  "false_accept_rate_k8_unanimous_pct": 87.1,
+  "n_accepted_k5_majority": 78,
+  "false_accept_rate_k5_majority_pct": 94.87,
+  "total_wall_seconds": 2493.4
+}
